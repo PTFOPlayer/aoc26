@@ -1,0 +1,10 @@
+[workspace]
+resolver = "3"
+members = ["day1", "day2"]
+
+[package]
+name = "aoc26"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
