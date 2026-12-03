@@ -1,6 +1,6 @@
 [workspace]
 resolver = "3"
-members = ["day1", "day2"]
+members = ["day1", "day2", "day3"]
 
 [package]
 name = "aoc26"
